@@ -1,0 +1,118 @@
+[
+  {
+    "intent": "experience",
+    "question_examples": ["Tell me about your experience", "Walk me through your background"],
+    "short_answer_en": "I have over ten years of experience in SAP Basis and Security, focusing on S/4HANA, Fiori, SAP BTP and Oracle. I manage upgrades, performance, and access control with GRC AC, and I’m used to working with global teams.",
+    "expanded_points_en": [
+      "System administration and performance tuning",
+      "GRC AC (SoD, BRM, Firefighter)",
+      "Work with international teams"
+    ],
+    "keywords": ["S/4HANA", "Fiori", "BTP", "Oracle", "GRC AC"],
+    "tone": "concise"
+  },
+  {
+    "intent": "hobbies",
+    "question_examples": ["What do you like to do in your free time?", "Tell me about your hobbies"],
+    "short_answer_en": "I enjoy going to the gym and practicing Krav Maga. I also spend time with my family — we go for walks with our dog, and on Fridays we have a ‘burger night’ at home.",
+    "expanded_points_en": [
+      "Fitness and discipline",
+      "Quality time with family",
+      "Simple weekly traditions"
+    ],
+    "keywords": ["gym", "Krav Maga", "family", "movies", "burger night"],
+    "tone": "friendly"
+  },
+  {
+    "intent": "strengths",
+    "question_examples": ["What are your strengths?", "What do you do well?"],
+    "short_answer_en": "Problem-solving under pressure and discipline. I keep systems stable, document clearly, and collaborate well with cross-functional teams.",
+    "expanded_points_en": [
+      "Stability and reliability",
+      "Clear communication",
+      "Teamwork"
+    ],
+    "keywords": ["problem-solving", "reliability", "teamwork"],
+    "tone": "concise"
+  },
+  {
+    "intent": "weaknesses",
+    "question_examples": ["What are your weaknesses?", "What would you like to improve?"],
+    "short_answer_en": "I tend to be very detail-oriented, so I double-check my work. I’m improving by balancing accuracy with speed and prioritization.",
+    "expanded_points_en": [
+      "Detail focus",
+      "Time management improvement"
+    ],
+    "keywords": ["detail-oriented", "prioritization"],
+    "tone": "friendly"
+  },
+  {
+    "intent": "career_start",
+    "question_examples": ["When did you start with SAP?", "How did you begin your SAP career?"],
+    "short_answer_en": "I started in IT support and access management, and moved into SAP Basis in 2013. Since then, I’ve focused on administration and security of SAP environments.",
+    "expanded_points_en": [
+      "Growth path from support to Basis",
+      "Security and administration focus"
+    ],
+    "keywords": ["Basis", "access management"],
+    "tone": "concise"
+  },
+  {
+    "intent": "why_hire_you",
+    "question_examples": ["Why should we hire you?", "What makes you the right fit?"],
+    "short_answer_en": "I bring solid hands-on experience in SAP Basis and Security with S/4HANA and GRC AC, a disciplined work style, and calm problem-solving under pressure. I can add value quickly and collaborate well with global teams.",
+    "expanded_points_en": [
+      "Fast ramp-up",
+      "Ownership and reliability"
+    ],
+    "keywords": ["S/4HANA", "GRC", "performance", "audits"],
+    "tone": "confident"
+  },
+  {
+    "intent": "conflict",
+    "question_examples": ["Tell me about a conflict at work", "How do you handle disagreements?"],
+    "short_answer_en": "When facing conflicts, I try to listen first and understand the other perspective. Then I look for common ground and propose a solution that benefits both sides.",
+    "expanded_points_en": [
+      "Listen actively",
+      "Focus on collaboration",
+      "Keep a professional attitude"
+    ],
+    "keywords": ["conflict", "teamwork", "resolution"],
+    "tone": "calm"
+  },
+  {
+    "intent": "salary_expectation",
+    "question_examples": ["What are your salary expectations?", "How much do you want to earn?"],
+    "short_answer_en": "I’m open to a fair offer that reflects my experience and responsibilities. I’m more focused on the role and growth opportunities.",
+    "expanded_points_en": [
+      "Flexibility",
+      "Focus on career development"
+    ],
+    "keywords": ["salary", "compensation", "expectations"],
+    "tone": "professional"
+  },
+  {
+    "intent": "achievement",
+    "question_examples": ["What is your biggest achievement?", "Tell me about a success at work"],
+    "short_answer_en": "One of my biggest achievements was supporting a critical SAP migration with zero downtime. It required teamwork, planning, and fast problem-solving.",
+    "expanded_points_en": [
+      "Critical migration project",
+      "High availability maintained",
+      "Strong teamwork"
+    ],
+    "keywords": ["achievement", "success", "migration"],
+    "tone": "proud"
+  },
+  {
+    "intent": "failure_lesson",
+    "question_examples": ["Tell me about a failure", "What lesson did you learn from a mistake?"],
+    "short_answer_en": "Once I underestimated the time needed for a system upgrade, and the project was delayed. I learned the importance of realistic planning and early communication.",
+    "expanded_points_en": [
+      "Project delay due to underestimated effort",
+      "Improved time estimation",
+      "Better communication with stakeholders"
+    ],
+    "keywords": ["failure", "lesson", "planning"],
+    "tone": "honest"
+  }
+]
